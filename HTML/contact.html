@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TravelVista - Contact Us</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/contact.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+
+        <div class="logo">
+            <img src="../IMAGES/logo.png" alt="TravelVista Logo">
+            <span>TravelVista</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Page Banner -->
+    <section class="page-banner">
+
+        <div>
+            <h1>Contact Us</h1>
+
+            <p>
+                Plan your next journey with TravelVista.
+            </p>
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p>
+                Have a question or want to plan a trip?
+                Send us your details and we will help you
+                with your travel enquiry.
+            </p>
+
+
+            <div class="contact-box">
+
+                <h3>📍 Address</h3>
+
+                <p>
+                    TravelVista Tours,<br>
+                    Mumbai, Maharashtra, India
+                </p>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <h3>📞 Phone</h3>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <h3>✉️ Email</h3>
+
+                <p>
+                    info@travelvista.com
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Booking Form -->
+        <div class="contact-form">
+
+            <h2>Booking Enquiry</h2>
+
+            <form id="bookingForm">
+
+                <label for="name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <label for="email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label for="destination">Select Destination</label>
+
+                <select id="destination" name="destination" required>
+
+                    <option value="">-- Select Destination --</option>
+
+                    <option value="Goa">Goa</option>
+
+                    <option value="Manali">Manali</option>
+
+                    <option value="Jaipur">Jaipur</option>
+
+                    <option value="Kerala">Kerala</option>
+
+                    <option value="Kashmir">Kashmir</option>
+
+                    <option value="Mumbai">Mumbai</option>
+
+                </select>
+
+
+                <label for="travelers">Number of Travelers</label>
+
+                <input
+                    type="number"
+                    id="travelers"
+                    name="travelers"
+                    min="1"
+                    placeholder="Enter number of travelers"
+                    required
+                >
+
+
+                <label for="date">Travel Date</label>
+
+                <input
+                    type="date"
+                    id="date"
+                    name="date"
+                    required
+                >
+
+
+                <label for="message">Message</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Tell us about your travel plans..."
+                ></textarea>
+
+
+                <button type="submit">
+                    Send Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-content">
+
+            <h2>TravelVista</h2>
+
+            <p>Your journey begins here.</p>
+
+            <p>© 2026 TravelVista. All Rights Reserved.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="../JS/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,170 @@
+/* ================================
+   GALLERY PAGE
+================================ */
+
+.page-banner {
+    min-height: 300px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)
+        ),
+        url("../IMAGES/hero.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.page-banner h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+
+/* ================================
+   GALLERY SECTION
+================================ */
+
+.gallery-section {
+    padding: 70px 7%;
+    background-color: #f5f7fa;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    color: #168aad;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    color: #666;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+
+/* ================================
+   GALLERY GRID
+================================ */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* Gallery item */
+
+.gallery-item {
+    position: relative;
+    height: 280px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background-color: white;
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* Gallery image */
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.5s;
+}
+
+
+/* Zoom effect */
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+
+/* ================================
+   IMAGE CAPTION
+================================ */
+
+.gallery-caption {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.65);
+
+    color: white;
+
+    transform: translateY(100%);
+
+    transition: transform 0.4s;
+}
+
+.gallery-item:hover .gallery-caption {
+    transform: translateY(0);
+}
+
+.gallery-caption h3 {
+    margin-bottom: 5px;
+    font-size: 21px;
+}
+
+.gallery-caption p {
+    font-size: 14px;
+}
+
+
+/* ================================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 800px) {
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item {
+        height: 250px;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+
+}
